@@ -3,7 +3,7 @@ Abstract ValueObject, but only this one. Strings is a good object to have even i
 
 ###Internet Objects
 * Host/Domain
-* URL
+* URL (Done by Candelario)
 
 ###Banking objects
 * Money
